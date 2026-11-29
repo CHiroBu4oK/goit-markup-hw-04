@@ -1,0 +1,49 @@
+.team{
+    background: #f4f4fd;
+    padding-top: 120px;
+    padding-bottom: 120px;
+}
+.team-header{
+    font-family: "Roboto", sans-serif;
+font-weight: 700;
+font-size: 36px;
+line-height: 1.11111;
+letter-spacing: 0.02em;
+text-align: center;
+color: #2e2f42;
+margin-bottom: 72px;
+}
+.team-list{
+display: flex;
+align-items: flex-start;
+justify-content: flex-start;
+flex-direction: row;
+gap: 24px;
+}
+.team-card{
+    background-color: #fff;
+    text-align: center;
+    border-radius: 0 0 4px 4px;
+}
+.team-card-name{
+    font-family: "Roboto", sans-serif;
+font-weight: 500;
+font-size: 20px;
+line-height: 1.2;
+letter-spacing: 0.02em;
+text-align: center;
+color: #2e2f42;
+margin-bottom: 8px;
+}
+.team-card-text{
+    font-family: "Roboto", sans-serif;
+font-weight: 400;
+font-size: 16px;
+line-height: 1.5;
+letter-spacing: 0.02em;
+text-align: center;
+color: #434455;
+}
+.team-card-content{
+    padding: 32px 16px;
+}
