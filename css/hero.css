@@ -1,6 +1,10 @@
 .hero{
-   
-    background-color: #2e2f42;
+    background-image: url(../images/hero-bg.jpg);
+    background: linear-gradient(180deg, rgba(46, 47, 66, 0.7) 0%, rgba(46, 47, 66, 0.7) 100%);
+    background-size: cover;
+    max-width: 1440px;
+    background-position: center;
+    background-repeat: no-repeat;
     padding-top: 188px;
     padding-bottom: 188px;
 }
@@ -36,6 +40,7 @@ max-width: 496px;
     flex-direction: row;
     gap: 0;
     border: none;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
 }
 .hero-button:hover,
 .hero-button:focus{
